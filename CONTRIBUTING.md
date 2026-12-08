@@ -9,4 +9,4 @@
 - Всеки Pull Request затваря съответния Issue чрез `Closes #<номер>`.
 - Всички промени влизат в `main` само след одобрение от ревюър.
 
-Branching strategy: TBD
+Branching strategy: Trunk-based development — кратки промени директно към main.
