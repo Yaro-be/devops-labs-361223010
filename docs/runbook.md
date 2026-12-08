@@ -1,19 +1,17 @@
-# Runbook
+# Runbook — Оперативни команди
 
-> Fill in every TODO with exact commands. / Попълнете всяко TODO с точни команди.
+## Инсталиране на зависимости
+```bash
+pip install -r requirements.txt
+```
 
-## Start locally / Локално стартиране
+## Стартиране на услугата
+```bash
+uvicorn app.main:app --host 0.0.0.0 --port 8000
+```
 
-TODO
-
-## Check that it works / Проверка, че работи
-
-TODO: which address do you open and what should you see? / кой адрес отваряте и какво трябва да видите?
-
-## Run the tests / Тестове
-
-TODO
-
-## When something breaks / Когато нещо се счупи
-
-TODO: the first three things you check. / първите три неща, които проверявате.
+## Проверка на състоянието
+```bash
+curl -i http://localhost:8000/health
+curl -i http://localhost:8000/ready
+```
