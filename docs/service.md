@@ -1,21 +1,11 @@
-# Service / Услугата
+# Notes API — Описание на услугата
 
-> Fill in every TODO. / Попълнете всяко TODO.
+Учебна уеб услуга на Python (FastAPI) за управление на бележки.
 
-## Purpose / Предназначение
+## Адреси (Endpoints)
 
-TODO: two or three sentences: what the service does and for whom. / две-три изречения: какво прави услугата и за кого.
-
-## Endpoints / Адреси
-
-| Method | Path | What it does / Какво прави |
-|---|---|---|
-| GET | /health | TODO |
-| GET | /version | TODO |
-| GET | /notes | TODO |
-| POST | /notes | TODO |
-| GET | /notes/{id} | TODO |
-
-## Dependencies / Зависимости
-
-TODO: what the service needs in order to run. / какво е нужно на услугата, за да работи.
+- `GET /health` — проверка дали приложението работи; връща `{"status": "ok"}`.
+- `GET /ready` — проверка на връзката с базата данни; връща код `200`, ако е готова, или `503`, ако няма връзка.
+- `GET /model` — връща кой ML модел е зареден от променливата `MODEL_PATH`.
+- `GET /version` — връща текущата версия на приложението от `APP_VERSION` (по подразбиране `0.1.0`).
+- `GET /notes` и `POST /notes` — списък и създаване на бележки.
