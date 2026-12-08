@@ -3,7 +3,6 @@
 > Keep the table in alphabetical order. One term per row. / Пазете таблицата по азбучен ред. Един термин на ред.
 
 | Term / Термин | Meaning / Значение |
-| Branch | Отделно разклонение в Git за безопасна работа по нова задача. |
 |---|---|
 | CI | Continuous integration: every change is built and tested automatically. / Всяка промяна се изгражда и тества автоматично. |
 | Commit | Запазена снимка на промените по файловете в историята на Git. |
