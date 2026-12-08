@@ -9,4 +9,4 @@
 - Всеки Pull Request затваря съответния Issue чрез `Closes #<номер>`.
 - Всички промени влизат в `main` само след одобрение от ревюър.
 
-Branching strategy: TBD
+Branching strategy: GitHub Flow — работа в отделни feature клонове и сливане в main след преглед и одобрение.
