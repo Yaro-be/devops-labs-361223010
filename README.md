@@ -137,3 +137,5 @@ ruff check .
 ## Lab 2: teamwork
 
 In Lab 2 the code is not touched. You work in pairs on the documentation in the `docs/` folder. The tasks are in [BACKLOG.en.md](BACKLOG.en.md).
+
+[![CI](https://github.com/Yaro-be/devops-labs-361223010/actions/workflows/ci.yml/badge.svg)](https://github.com/Yaro-be/devops-labs-361223010/actions/workflows/ci.yml)
