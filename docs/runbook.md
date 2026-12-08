@@ -21,3 +21,11 @@ curl -i http://localhost:8000/ready
 - Стартиране в заден фон: `docker run -d --name notex-api -p 8000:8000 notex-api:0.3.0`
 - Преглед на логовете: `docker logs -f notex-api`
 - Спиране и премахване: `docker rm -f notex-api`
+
+## Стартиране с Compose
+
+- Стартиране на услугите в заден фон: `docker compose up -d --build`
+- Проверка на статуса: `docker compose ps`
+- Преглед на логовете: `docker compose logs -f app`
+- Спиране и премахване на контейнерите и мрежата (данните във volume се пазят): `docker compose down`
+- Пълно изчистване заедно с именуваните volumes (изтрива базата данни): `docker compose down -v`
