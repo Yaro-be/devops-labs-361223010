@@ -22,3 +22,5 @@ markdown_extensions:
 
 exclude_docs: |
   adr/template.md
+
+- "0002. Къде работи услугата": adr/0002-service-hosting.md
