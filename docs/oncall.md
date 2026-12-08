@@ -1,9 +1,6 @@
-# On-call / Дежурства
-
-| Week / Седмица | On call / Дежурен | Backup / Резерва |
+| Седмица | Дежурен (Primary) | Резерва (Backup) |
 |---|---|---|
-| 4 | template | template |
-| 5 | TBD | TBD |
-| 6 | TBD | TBD |
-| 7 | TBD | TBD |
-| 8 | TBD | TBD |
+| 5 | @Yaro-be | @yaro-be2 |
+| 6 | @Yaro-be | @yaro-be2 |
+| 7 | @yaro-be2 | @Yaro-be |
+| 8 | @yaro-be2 | @Yaro-be |
